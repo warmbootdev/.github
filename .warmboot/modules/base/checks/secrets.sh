@@ -16,8 +16,18 @@ if ((${#ranges[@]} == 0)); then
   (cd "$tree" && tool gitleaks zricethezav/gitleaks:v8.30.1 dir --no-banner --redact --config "$config" .)
   exit
 fi
+# When git fails, gitleaks logs that its "stderr is not empty", reports no leaks in
+# what little it read and exits 0. A count of 0 commits is no sign of it: deletions,
+# renames and binary files count as 0 too.
 status=0
+log="$(mktemp)"
+trap 'rm -f "$log"' EXIT
 for range in "${ranges[@]}"; do
-  tool gitleaks zricethezav/gitleaks:v8.30.1 git --no-banner --redact --config "$config" --log-opts="$range" . || status=1
+  tool gitleaks zricethezav/gitleaks:v8.30.1 git --no-banner --redact --config "$config" --log-opts="$range" . \
+    2>&1 | tee "$log" || status=1
+  if grep -F 'stderr is not empty' "$log" > /dev/null; then
+    echo "secrets: gitleaks could not read all of $range (git's error is above)" >&2
+    status=1
+  fi
 done
 exit "$status"
