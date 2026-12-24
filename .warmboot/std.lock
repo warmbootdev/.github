@@ -1,6 +1,6 @@
 {
-  "version": "v0.3.0",
-  "source": "e9b93d79e9c353900448edf4911ebb58aaec0cf4",
+  "version": "v0.3.1",
+  "source": "fe3f4ae7dee117994d3d5ae4cb6107909d028be6",
   "files": {
     ".editorconfig": "fcd620957c81ef75376ad56f4f2d3731597161e31aeeb9128c2950c2471e1aa0",
     ".gitattributes": "da4645486097750f4aecc94aea9b4f6385f874c49d599a71f966b25e746c552e",
@@ -17,7 +17,7 @@
     ".warmboot/modules/base/checks/attribution.sh": "f5f7ad93071a2c739a58a212cd59e5882bc2e6e7074758a763555a9318a7ea1a",
     ".warmboot/modules/base/checks/commits.sh": "1e3940cf4cedae08221ea9859e11ed915dbf137833ebd8ebdc44a7c1ec56558a",
     ".warmboot/modules/base/checks/prettier.sh": "70e5ec1fc4eed0594be6f51ba89921730d07609438afcb38ec298c6e11f73431",
-    ".warmboot/modules/base/checks/secrets.sh": "c45168f5538417b10acfecb7464f1bf0d7dec7527d0d1813123f99dbe8204cee",
+    ".warmboot/modules/base/checks/secrets.sh": "f3ce07875a765558b2775e0ce5fd35ab3513a6caedcc176a712162c49c94e04f",
     ".warmboot/modules/base/fragments/editorconfig": "6c1913610992d3c1377e77c670b3e38c7d2cc70db34c537ea2a5e6532af4bb32",
     ".warmboot/modules/base/fragments/gitattributes": "6395707c4464d627c1df8f2bb457983a90d366f6ac09f2f6feb9cdbd9cac88fe",
     ".warmboot/modules/base/fragments/gitignore": "04f2f4475212e117fe77e31bea48966cef45fef370602a7731d6e1b4fed4e45f",
@@ -25,10 +25,10 @@
     ".warmboot/modules/base/fragments/prettierignore": "61fc7de4c4173fb8c3007a83245a898c866e55e3f072564b906d2f24df9e356f",
     ".warmboot/modules/base/fragments/prettierrc.json": "454e2abb47508538b883c7949f756c9aeef99a97ef3120fa855e6a62ef31cfb4",
     ".warmboot/modules/base/gitleaks.toml": "f20a4f49081d851600179219086a42e939dd965765a26673ddfd2ccddc10b050",
-    ".warmboot/modules/base/lib/tool.sh": "7a776a4f62a208396dab73df8e0da58c64da7b2cb82d4352a3716305fe7ffe99",
+    ".warmboot/modules/base/lib/tool.sh": "a1cac544b2dcb0ef955eee4c56755073f865835247e99f09f13cf5118c4d3ab2",
     ".warmboot/modules/base/module.toml": "6ff8220a26dcf06052913e5103a6bba2cd9eac6fcccf503416923d042d1fad19",
     ".warmboot/prettier-packages": "f3165e9df07154b1cee43d5f3a195c28ff9c870168e7040adf60d1e612d0b2b7",
-    ".warmboot/std.py": "a11a976cd6d1b88b3a5ed1c1b4671847f230c7a7a348ba715452ef80b1559343",
+    ".warmboot/std.py": "c12b88296bcec771e1f1a9b9158f587ae66a64373c268bab95c9739a63dabeb5",
     ".warmboot/workflow/std.yml": "5d6d8050d5dab67c852da6faaeea713aefa9c8ecbae3ae7233551d7d1290d350"
   }
 }
