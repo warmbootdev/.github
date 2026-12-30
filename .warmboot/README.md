@@ -46,6 +46,9 @@ diff is everything the release changes here.
   (so they cannot see `.warmboot/`), std also writes `src/Warmboot.Build.props`, and
   `src/Directory.Build.props` imports it: `<Import Project="$(MSBuildThisFileDirectory)Warmboot.Build.props" />`.
   Dockerfiles copy it with `Directory.Build.props`.
+- **`[dotnet] sdk-image = "mcr.microsoft.com/dotnet/sdk:10.0"`**: the image the
+  `image-sdk` check builds on before a push. Needed only when the Dockerfiles name more
+  than one .NET SDK image.
 - **Extra hook steps**: executables in `.githooks.d/commit-msg/` or
   `.githooks.d/pre-push/`, run in name order after std's checks. These always count;
   std's own checks block only when `enforce = true`.

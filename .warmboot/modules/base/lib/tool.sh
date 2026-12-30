@@ -28,3 +28,14 @@ tool() {
 tracked() {
   git ls-files --cached --others --exclude-standard -- "$@" | grep -v '^\.warmboot/' || true
 }
+
+# changed: the files a CI run's change touches, one per line, deletions included:
+# STD_HEAD against its merge base with STD_BASE. Fails when there is no change to
+# compare (a local run, a branch's first push, a base the clone does not have); the
+# caller then checks everything.
+changed() {
+  local base="${STD_BASE:-}" head="${STD_HEAD:-}" from
+  [[ -n "$base" && -n "$head" && ! "$base" =~ ^0+$ ]] || return 1
+  from="$(git merge-base "$base" "$head" 2> /dev/null)" || return 1
+  git -c core.quotePath=false diff --name-only --no-renames "$from" "$head"
+}
